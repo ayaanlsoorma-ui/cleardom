@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: cleardom-saas
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: CLEARDOM_DB_PATH
+        value: /tmp/cleardom.db
+      - key: PAYMENT_LINK_STARTER
+        sync: false
+      - key: PAYMENT_LINK_AGENCY
+        sync: false
+      - key: PAYMENT_LINK_SCALE
+        sync: false
+      - key: STRIPE_SECRET_KEY
+        sync: false
+      - key: STRIPE_WEBHOOK_SECRET
+        sync: false
