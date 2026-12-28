@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.db
+*.sarif
+*.patch
+prospect_audits/
+.venv/
+dist/
+build/
+*.egg-info/
+.env
